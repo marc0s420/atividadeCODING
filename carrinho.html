@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Carrinho | Minha Loja</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="index.html" class="logo">
+        Minha Loja
+    </a>
+
+    <div class="header-title">
+        Carrinho de compras
+    </div>
+
+</header>
+
+
+<main class="container">
+
+    <h1>
+        Seu carrinho
+    </h1>
+
+    <div class="cart-layout">
+
+        <section id="cartItems">
+
+            <div class="empty-cart">
+
+                <h2>
+                    Seu carrinho está vazio
+                </h2>
+
+                <p>
+                    Adicione produtos para continuar.
+                </p>
+
+                <a
+                    href="index.html"
+                    class="primary-button"
+                >
+                    Continuar comprando
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <aside class="summary">
+
+            <h2>
+                Resumo
+            </h2>
+
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <strong id="subtotal">
+                    R$ 0,00
+                </strong>
+            </div>
+
+            <div class="summary-line">
+                <span>Frete</span>
+                <strong>
+                    Calculado no próximo passo
+                </strong>
+            </div>
+
+            <hr>
+
+            <div class="summary-total">
+
+                <span>Total</span>
+
+                <strong id="total">
+                    R$ 0,00
+                </strong>
+
+            </div>
+
+            <button
+                class="primary-button full"
+                onclick="goToCheckout()"
+            >
+                Continuar
+            </button>
+
+        </aside>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
