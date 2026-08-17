@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Pesquisa | Minha Loja</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="index.html" class="logo">
+        Minha Loja
+    </a>
+
+    <div class="search-container">
+
+        <input
+            id="searchPageInput"
+            class="search-input"
+            placeholder="Pesquisar produtos..."
+        >
+
+        <button
+            onclick="performSearch()"
+            class="search-button"
+        >
+            🔍
+        </button>
+
+    </div>
+
+    <a href="conta.html" class="header-account">
+        Minha conta
+    </a>
+
+    <a href="carrinho.html" class="cart">
+        🛒 Carrinho
+    </a>
+
+</header>
+
+
+<main class="container">
+
+    <div class="search-header">
+
+        <h1>
+            Resultados da pesquisa
+        </h1>
+
+        <p id="searchText">
+            Todos os produtos
+        </p>
+
+    </div>
+
+
+    <div class="search-layout">
+
+        <aside class="filters">
+
+            <h3>Filtrar por</h3>
+
+            <label>
+                <input type="checkbox">
+                Eletrônicos
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Informática
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Casa
+            </label>
+
+            <label>
+                <input type="checkbox">
+                Moda
+            </label>
+
+        </aside>
+
+
+        <section
+            class="products"
+            id="searchResults"
+        ></section>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
